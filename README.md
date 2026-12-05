@@ -65,9 +65,3 @@ The database creation script is provided in `database.sql`.
 
 ### 6.3 Search Student Profile
 <img width="1917" height="985" alt="Screenshot 2026-12-05 165812" src="https://github.com/user-attachments/assets/a2cc9990-b861-4b6a-89d8-65214a258dac" />
-
-
-
-### 6.4 Search Student Profile
-
-![Search Student Profile](screenshots/search-profile.png)
